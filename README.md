@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="嘉立创 EDA" width="128" height="128">
+</p>
+
 # 嘉立创 EDA（Cellium 组件）
 
 把 [嘉立创 EDA 专业版](https://pro.lceda.cn)（lceda-pro）的自动化能力接进 Cellium Agent：查连接、开会话、执行扩展 API 脚本、跑 DRC、导 BOM / 网表 / 截图。
